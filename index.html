@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6labs - AI Game Intelligence</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Coming Soon Overlay -->
+    <div id="coming-soon-overlay" class="coming-soon-overlay">
+        <div class="coming-soon-card">
+            <img src="weblogo.svg" alt="6labs.ai" class="coming-soon-logo">
+            <span class="coming-soon-badge">COMING SOON</span>
+            <p class="coming-soon-tagline">AI that learns games by watching users play</p>
+
+            <div class="coming-soon-form">
+                <input type="email" placeholder="Enter your email" class="email-input" id="email-input" required>
+                <button type="button" class="notify-btn" id="notify-btn">
+                    <span>Notify Me</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <a href="#" class="access-link" id="access-toggle">Press / Reporter access</a>
+
+            <div class="access-code-section" id="access-code-container">
+                <input type="text" placeholder="Enter access code" class="access-code-input" id="access-code-input">
+                <button type="button" class="access-btn" id="access-submit">Access Full Site</button>
+            </div>
+
+            <div class="coming-soon-footer">
+                <p>&copy; 2026 6labs.ai</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Site Content -->
+    <div id="main-site" class="main-site-hidden">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-logo">
+                    <img src="weblogo.svg" alt="6labs" height="28">
+                </div>
+                <div class="nav-links">
+                    <a href="#" class="nav-link active">Home</a>
+                    <a href="#how-it-works" class="nav-link">How It Works</a>
+                    <a href="#agents" class="nav-link">Agents</a>
+                    <a href="#data" class="nav-link">Data</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" fill="url(#sparkle-gradient)" stroke="url(#sparkle-gradient)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="sparkle-gradient" x1="0" y1="0" x2="24" y2="24">
+                                <stop offset="0%" style="stop-color:#ec4899"/>
+                                <stop offset="100%" style="stop-color:#8b5cf6"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    AI-Powered Game Intelligence
+                </span>
+                <h1 class="hero-title">AI that Learns Games<br>by Watching Them</h1>
+                <p class="hero-description">Turning gameplay video into the SixthSense™ Engine — AI that understands<br>player behavior at scale and powers intelligent game agents.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-large" onclick="document.getElementById('agents').scrollIntoView({ behavior: 'smooth' })">Explore Agents</button>
+                    <button class="btn-outline btn-large" onclick="document.getElementById('how-it-works').scrollIntoView({ behavior: 'smooth' })">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7 5L13 10L7 15V5Z" fill="currentColor"/>
+                        </svg>
+                        How It Works
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Scorecard -->
+            <div class="stats-row">
+                <div class="stat-item">
+                    <span class="stat-value">2M+</span>
+                    <span class="stat-label">Hours of gameplay / day</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">10K+</span>
+                    <span class="stat-label">Games & apps tracked</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">4</span>
+                    <span class="stat-label">Intelligent AI agents</span>
+                </div>
+            </div>
+
+        </div>
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">How It Works</span>
+                <h2 class="section-title">From Video to Intelligence</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <h3 class="step-title">Rich Gameplay Data</h3>
+                    <p class="step-desc">High-dimensionality gameplay video — including user actions, hesitation, and graphics context.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <h3 class="step-title">AI Learning</h3>
+                    <p class="step-desc">AI watches all the videos, labels them, and extracts semantic understanding of player behavior, game mechanics, and visual state.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <h3 class="step-title">SixthSense™ Engine</h3>
+                    <p class="step-desc">A foundational game-understanding model trained on massive gameplay data — the SixthSense™ Engine that powers all downstream agents.</p>
+                </div>
+                <div class="step-card">
+                    <span class="step-number">04</span>
+                    <h3 class="step-title">Intelligent Agents</h3>
+                    <p class="step-desc">Four specialized agents — Radiologist, Oracle, Forecaster, and Coach — each solving a unique challenge for game developers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Agents -->
+    <section id="agents" class="agents">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">AI Agents</span>
+                <h2 class="section-title">Meet the Agents</h2>
+                <p class="section-description">Four specialized AI agents powered by the SixthSense™ Engine, each designed to solve a unique challenge for game developers.</p>
+            </div>
+            <div class="agents-grid">
+                <div class="agent-card">
+                    <div class="agent-header">
+                        <div class="agent-icon">
+                            <img src="Radiologist (1).svg" alt="Radiologist" width="24" height="24">
+                        </div>
+                        <div class="agent-info">
+                            <h3 class="agent-title">Deep Session Inspector</h3>
+                            <span class="agent-label">Radiologist</span>
+                        </div>
+                    </div>
+                    <p class="agent-desc">Surfaces relevant gameplay clips in response to a developer's investigation. Inspects individual sessions with precision — like a medical radiologist examining imaging data.</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-header">
+                        <div class="agent-icon">
+                            <img src="Research.svg" alt="Oracle" width="24" height="24">
+                        </div>
+                        <div class="agent-info">
+                            <h3 class="agent-title">Behavioral Intelligence</h3>
+                            <span class="agent-label">Oracle</span>
+                        </div>
+                    </div>
+                    <p class="agent-desc">Learns by watching gameplay at scale. Develops meta-level understanding of player behavior, friction points, emergent strategies, and behavioral trends.</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-header">
+                        <div class="agent-icon">
+                            <img src="Forecaster.svg" alt="Forecaster" width="24" height="24">
+                        </div>
+                        <div class="agent-info">
+                            <h3 class="agent-title">Predictive Market Research</h3>
+                            <span class="agent-label">Forecaster</span>
+                        </div>
+                    </div>
+                    <p class="agent-desc">Runs population-scale experiments using AI players with distinct personas. Predicts how real players respond to balance changes before release.</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-header">
+                        <div class="agent-icon">
+                            <img src="Coach.svg" alt="Coach" width="24" height="24">
+                        </div>
+                        <div class="agent-info">
+                            <h3 class="agent-title">Personalized Player Guide</h3>
+                            <span class="agent-label">Coach</span>
+                        </div>
+                    </div>
+                    <p class="agent-desc">Observes individual gameplay and provides personalized guidance. Helps players improve performance without changes to game logic or design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Advantage -->
+    <section id="data" class="data-advantage">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Data Advantage</span>
+                <h2 class="section-title">Unmatched Game Data</h2>
+                <p class="section-description">Exclusive data partnerships create the richest gameplay dataset ever assembled.</p>
+            </div>
+            <div class="data-grid">
+                <div class="data-card">
+                    <div class="data-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="23 7 16 12 23 17 23 7"/>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="data-title">Gameplay Video</h3>
+                    <p class="data-desc">2M+ hours/day of diverse gameplay video across thousands of titles</p>
+                </div>
+                <div class="data-card">
+                    <div class="data-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="data-title">User Actions & Hesitation</h3>
+                    <p class="data-desc">Swipe, tap, mouse, keyboard inputs — plus unique hesitation data revealing decision conflict</p>
+                </div>
+                <div class="data-card">
+                    <div class="data-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="data-title">Graphics & Game Logs</h3>
+                    <p class="data-desc">Semantic screen understanding via GL hooks and deeper Unity/Unreal physics integration</p>
+                </div>
+                <div class="data-card">
+                    <div class="data-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="data-title">Anonymized User Journeys</h3>
+                    <p class="data-desc">Cross-game sessions, payment transactions, and behavioral profiles for population-scale insights</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <img src="weblogo.svg" alt="6labs" height="28" class="footer-logo">
+                    </div>
+                    <p class="footer-tagline">6labs.ai</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#how-it-works" class="footer-link">How It Works</a>
+                    <a href="#agents" class="footer-link">Agents</a>
+                    <a href="#data" class="footer-link">Data</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 6labs.ai &middot; All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    </div>
+    <!-- End Main Site Content -->
+
+    <script>
+        // Access code functionality
+        const CORRECT_CODE = '6labs2026'; // Change this to your desired access code
+        const accessToggle = document.getElementById('access-toggle');
+        const accessCodeContainer = document.getElementById('access-code-container');
+        const accessCodeInput = document.getElementById('access-code-input');
+        const accessSubmit = document.getElementById('access-submit');
+        const comingSoonOverlay = document.getElementById('coming-soon-overlay');
+        const mainSite = document.getElementById('main-site');
+        const emailInput = document.getElementById('email-input');
+        const notifyBtn = document.getElementById('notify-btn');
+
+        // Check if user already has access
+        if (localStorage.getItem('hasAccess') === 'true') {
+            showMainSite();
+        }
+
+        // Toggle access code input
+        accessToggle.addEventListener('click', (e) => {
+            e.preventDefault();
+            accessCodeContainer.classList.toggle('show');
+            if (accessCodeContainer.classList.contains('show')) {
+                accessCodeInput.focus();
+            }
+        });
+
+        // Handle access code submission
+        accessSubmit.addEventListener('click', () => {
+            const code = accessCodeInput.value.trim();
+            if (code === CORRECT_CODE) {
+                // Show success feedback
+                accessSubmit.textContent = 'Access Granted!';
+                accessSubmit.style.background = '#10b981';
+
+                setTimeout(() => {
+                    localStorage.setItem('hasAccess', 'true');
+                    showMainSite();
+                }, 800);
+            } else {
+                accessCodeInput.classList.add('error');
+                accessCodeInput.value = '';
+                accessCodeInput.placeholder = 'Invalid code. Try again.';
+
+                // Button feedback
+                accessSubmit.textContent = 'Invalid Code';
+                accessSubmit.style.background = '#ef4444';
+
+                setTimeout(() => {
+                    accessCodeInput.classList.remove('error');
+                    accessCodeInput.placeholder = 'Enter access code';
+                    accessSubmit.textContent = 'Access Full Site';
+                    accessSubmit.style.background = '';
+                }, 2000);
+            }
+        });
+
+        // Handle Enter key on access code input
+        accessCodeInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                accessSubmit.click();
+            }
+        });
+
+        // Handle email notification with better feedback
+        notifyBtn.addEventListener('click', () => {
+            const email = emailInput.value.trim();
+            if (email && emailInput.checkValidity()) {
+                // Disable button and show loading state
+                notifyBtn.disabled = true;
+                const originalHTML = notifyBtn.innerHTML;
+                notifyBtn.innerHTML = '<span>Submitting...</span>';
+                notifyBtn.style.opacity = '0.7';
+
+                // Simulate submission
+                setTimeout(() => {
+                    notifyBtn.innerHTML = '<span>✓ Subscribed!</span>';
+                    notifyBtn.style.background = '#10b981';
+                    emailInput.value = '';
+
+                    // Reset after 3 seconds
+                    setTimeout(() => {
+                        notifyBtn.innerHTML = originalHTML;
+                        notifyBtn.style.background = '';
+                        notifyBtn.style.opacity = '1';
+                        notifyBtn.disabled = false;
+                    }, 3000);
+                }, 1000);
+            } else {
+                emailInput.reportValidity();
+                emailInput.focus();
+            }
+        });
+
+        // Handle Enter key on email input
+        emailInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                notifyBtn.click();
+            }
+        });
+
+        function showMainSite() {
+            comingSoonOverlay.style.opacity = '0';
+            comingSoonOverlay.style.transition = 'opacity 0.5s ease';
+
+            setTimeout(() => {
+                comingSoonOverlay.style.display = 'none';
+                mainSite.classList.remove('main-site-hidden');
+                mainSite.classList.add('main-site-visible');
+            }, 500);
+        }
+    </script>
+
+</body>
+</html>
